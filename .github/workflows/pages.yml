@@ -34,7 +34,7 @@ jobs:
           PAGES_BASE_PATH: ${{ steps.pages.outputs.base_path }}
         run: |
           npm run build -- --base "${PAGES_BASE_PATH}/"
-          cp dist/index.html dist/404.html
+          node scripts/pages-routes.mjs
       - uses: actions/upload-pages-artifact@v4
         with:
           path: dist
