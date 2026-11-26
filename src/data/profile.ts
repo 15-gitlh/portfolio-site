@@ -1,0 +1,42 @@
+import { publicAsset } from '../publicAsset'
+export const profile = {
+  name: '林琪焜',
+  englishName: 'LIN QIKUN',
+  locationEn: 'HANGZHOU, CHINA',
+  gender: '男',
+  hometown: '福建',
+  city: '浙江杭州',
+  university: '中国计量大学',
+  major: '数据科学与大数据技术',
+  grade: '大一',
+  degree: '本科在读',
+  email: '3407322043@qq.com',
+  phone: '19816873265',
+  roles: ['大学生', 'AI应用实践者', '青年创新探索者'],
+  directions: ['人工智能', '技术创新', '教育实践', '商业探索'],
+  keywords: [
+    'AI',
+    'Technology',
+    'Education',
+    'Innovation',
+    'Entrepreneurship',
+    'Growth',
+  ],
+  bio: [
+    '我对人工智能、技术创新、教育实践与商业探索充满兴趣，希望通过持续学习和实际行动，将知识转化为解决实际问题的能力。',
+    '我相信大学不仅是获取知识的阶段，更是探索自我、创造价值和不断突破边界的过程。',
+    '保持好奇，勇于实践，持续成长，是我对未来的期待。',
+  ],
+  portrait: publicAsset('/images/lin-qikun-portrait.jpg'),
+  portraitDimensions: { width: 786, height: 1010 },
+  wechatQr: publicAsset('/images/wechat-qr.jpg'),
+}
+export const navigation = [
+  { id: 'home', zh: '首页', en: 'Home' },
+  { id: 'about', zh: '关于我', en: 'About' },
+  { id: 'works', zh: '作品', en: 'Works' },
+  { id: 'experience', zh: '经历', en: 'Experience' },
+  { id: 'achievements', zh: '荣誉', en: 'Achievements' },
+  { id: 'brand', zh: '自媒体', en: 'Personal Brand' },
+  { id: 'insights', zh: '思考', en: 'Insights' },
+]
